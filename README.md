@@ -1,4 +1,4 @@
-### Hey, I'm Deepak! 👋
+# Hey, I'm Deepak! 👋
 
 A product designer who likes building things, too.
 
